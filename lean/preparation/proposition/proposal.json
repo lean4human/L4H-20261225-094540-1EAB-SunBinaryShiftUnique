@@ -1,0 +1,123 @@
+{
+  "clauses": [
+    {
+      "excerpt": "x,y,z are nonnegative integers",
+      "id": "domain",
+      "lean_fragment": "t : Nat × Nat × Nat × Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x,y,z",
+      "id": "order",
+      "lean_fragment": "let (x, y, z, w) := t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "w is 0 or 1",
+      "id": "shift",
+      "lean_fragment": "w = 0 ∨ w = 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x^4 + y^2 + (z^2 + 11*16^w)/60",
+      "id": "identity",
+      "lean_fragment": "60 * n = 60 * (x ^ 4 + y ^ 2) + z ^ 2 + 11 * 16 ^ w",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for all n > 0",
+      "id": "positive",
+      "lean_fragment": "∀ n : Nat, 0 < n →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) = 1",
+      "id": "exists",
+      "lean_fragment": "∃ t : Nat × Nat × Nat × Nat, sunPair n t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) = 1",
+      "id": "only",
+      "lean_fragment": "∀ u : Nat × Nat × Nat × Nat, sunPair n u → u = t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "only for n =",
+      "id": "necessary",
+      "lean_fragment": "→\n    n ∈",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "1, 71, 78, 247, 542, 1258, 1907, 5225, 19798",
+      "id": "indices",
+      "lean_fragment": "[1, 71, 78, 247, 542, 1258, 1907, 5225, 19798]",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-56d3f6e61dd6beab93f824b5e06a8094955b3854",
+  "reading": {
+    "en": {
+      "contribution": "The proposed restriction would exclude all other positive integers from having exactly one representation.",
+      "credit": "Zhi-Wei Sun gave the counts and the conjectures. JeremyDevs formalized the counting rule. ToshikiShimizu supplied one witness per positive input through ten thousand. Smaran Reddy Damugatla reported a larger computational check of existence.",
+      "motivation": "The nine examples range from the first term to an index beyond the attached table.",
+      "statement": "For a positive integer $n$, let $r(n)$ count the ordered quadruples $(x,y,z,w)$ with $x,y,z$ nonnegative integers and $w\\in\\{0,1\\}$ satisfying\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\nIf $r(n)=1$, must $n$ belong to the set\n$$\\{1,71,78,247,542,1258,1907,5225,19798\\}\\,?$$",
+      "title": "Can any other index have a unique representation with one of two shifts?"
+    },
+    "zh": {
+      "contribution": "该限制若成立，就能排除其余正整数恰有一种表示的可能。",
+      "credit": "孙智伟给出数表和猜想。JeremyDevs 写出计数的形式定义，ToshikiShimizu 为一万以内的每个正整数给出一组表示。Smaran Reddy Damugatla 报告了更大范围的存在性计算检验。",
+      "motivation": "九个例子从首项一直延伸到附表范围以外。",
+      "statement": "对正整数 $n$，令 $r(n)$ 为满足下式的有序四元组 $(x,y,z,w)$ 的个数，其中 $x,y,z$ 为非负整数，$w\\in\\{0,1\\}$。\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\n若 $r(n)=1$，则 $n$ 是否必属于下列集合？\n$$\\{1,71,78,247,542,1258,1907,5225,19798\\}$$",
+      "title": "四次幂与两个平方搭配两种常数项时恰有一种表示的九个候选下标"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-094540-1EAB-SunBinaryShiftUnique",
+  "review_scope": {
+    "boundary_cases": "The condition is necessary only. There is no upper bound in the premise.",
+    "correspondence": {
+      "conclusion": "The input belongs to the list of nine indices.",
+      "correspondence": "Multiplication by the specified positive denominator enforces exact division. The tuple exists and every admissible tuple equals it. This implies list membership. No converse is imposed.",
+      "definitions": "The input is positive. The first three coordinates are nonnegative integers. The last coordinate is zero or one. The tuples are ordered.",
+      "hypotheses": "A positive integer with exactly one admissible tuple.",
+      "reviewer": "site-review-kphTdiVtzLQnT5nZQSsQWrxWX2egNS132sNiKv0Dx0g",
+      "scope": "The condition is necessary only. There is no upper bound in the premise.",
+      "source_statement": "For a positive integer $n$, let $r(n)$ count the ordered quadruples $(x,y,z,w)$ with $x,y,z$ nonnegative integers and $w\\in\\{0,1\\}$ satisfying\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\nIf $r(n)=1$, must $n$ belong to the set\n$$\\{1,71,78,247,542,1258,1907,5225,19798\\}\\,?$$"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The input is positive. The first three coordinates are nonnegative integers. The last coordinate is zero or one. The tuples are ordered.",
+    "nonvacuity": "At the first input the first two coordinates and the exponent are zero and the third coordinate is seven. The count is one.",
+    "preparer": "site-publication-56d3f6e61dd6beab93f824b5e06a8094955b3854",
+    "reviewer": "site-review-kphTdiVtzLQnT5nZQSsQWrxWX2egNS132sNiKv0Dx0g",
+    "source_sha256": "c6eb6442671fb4b9a651e3c993ec2d82be010098954fda51c7b6294077e229f0",
+    "target_digest": "4675440445929297a007b4ca20f2e7617659db57fdb7e7082a3de1a72a5914b3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, lines five through seven, restriction on singleton indices.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun gave the counts and the conjectures. JeremyDevs formalized the counting rule. ToshikiShimizu supplied one witness per positive input through ten thousand. Smaran Reddy Damugatla reported a larger computational check of existence.",
+    "revision": "56d3f6e61dd6beab93f824b5e06a8094955b3854",
+    "sha256": "c6eb6442671fb4b9a651e3c993ec2d82be010098954fda51c7b6294077e229f0"
+  },
+  "source_digest": "c6eb6442671fb4b9a651e3c993ec2d82be010098954fda51c7b6294077e229f0",
+  "sources": {
+    "README.md": {
+      "sha256": "c6eb6442671fb4b9a651e3c993ec2d82be010098954fda51c7b6294077e229f0"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef sunPair (n : Nat) (t : Nat × Nat × Nat × Nat) : Prop :=\n  let (x, y, z, w) := t\n  (w = 0 ∨ w = 1) ∧ 60 * n = 60 * (x ^ 4 + y ^ 2) + z ^ 2 + 11 * 16 ^ w\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : Nat, 0 < n →\n    (∃ t : Nat × Nat × Nat × Nat, sunPair n t ∧\n      ∀ u : Nat × Nat × Nat × Nat, sunPair n u → u = t) →\n    n ∈ ([1, 71, 78, 247, 542, 1258, 1907, 5225, 19798] : List Nat)\n",
+    "state": "preparing",
+    "target_digest": "4675440445929297a007b4ca20f2e7617659db57fdb7e7082a3de1a72a5914b3"
+  },
+  "target_id": "proposition"
+}
