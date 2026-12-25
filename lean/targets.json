@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-094540-1EAB-SunBinaryShiftUnique",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4675440445929297a007b4ca20f2e7617659db57fdb7e7082a3de1a72a5914b3",
+      "source": {
+        "revision": "56d3f6e61dd6beab93f824b5e06a8094955b3854",
+        "path": "README.md",
+        "sha256": "c6eb6442671fb4b9a651e3c993ec2d82be010098954fda51c7b6294077e229f0",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349957, revision seventeen, lines five through seven, restriction on singleton indices.",
+        "prior_credit": "Zhi-Wei Sun gave the counts and the conjectures. JeremyDevs formalized the counting rule. ToshikiShimizu supplied one witness per positive input through ten thousand. Smaran Reddy Damugatla reported a larger computational check of existence."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $r(n)$ count the ordered quadruples $(x,y,z,w)$ with $x,y,z$ nonnegative integers and $w\\in\\{0,1\\}$ satisfying\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\nIf $r(n)=1$, must $n$ belong to the set\n$$\\{1,71,78,247,542,1258,1907,5225,19798\\}\\,?$$",
+          "title": "Can any other index have a unique representation with one of two shifts?",
+          "value": "The proposed restriction would exclude all other positive integers from having exactly one representation."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，令 $r(n)$ 为满足下式的有序四元组 $(x,y,z,w)$ 的个数，其中 $x,y,z$ 为非负整数，$w\\in\\{0,1\\}$。\n$$n=x^4+y^2+\\frac{z^2+11\\cdot16^w}{60}.$$\n\n若 $r(n)=1$，则 $n$ 是否必属于下列集合？\n$$\\{1,71,78,247,542,1258,1907,5225,19798\\}$$",
+          "title": "四次幂与两个平方搭配两种常数项时恰有一种表示的九个候选下标",
+          "value": "该限制若成立，就能排除其余正整数恰有一种表示的可能。"
+        }
+      }
+    }
+  }
 }
