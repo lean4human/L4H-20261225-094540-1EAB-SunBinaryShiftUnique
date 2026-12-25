@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "One is an actual singleton, and the last listed index is checked by direct enumeration.",
+      "clause": "domain",
+      "conclusion": "An existential witness plus equality of every other witness expresses exact uniqueness.",
+      "definitions": "Natural coordinates retain zero, and the input guard is separate from the witness domain.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Natural coordinates retain zero, and the input guard is separate from the witness domain.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index with exactly one ordered tuple falls in the fixed list.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five through seven. Natural coordinates retain zero, and the input guard is separate from the witness domain.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is an actual singleton, and the last listed index is checked by direct enumeration.",
+      "clause": "order",
+      "conclusion": "An existential witness plus equality of every other witness expresses exact uniqueness.",
+      "definitions": "Tuple equality compares all four coordinates in source order, including the last coordinate for the exponent.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Tuple equality compares all four coordinates in source order, including the last coordinate for the exponent.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index with exactly one ordered tuple falls in the fixed list.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five through seven. Tuple equality compares all four coordinates in source order, including the last coordinate for the exponent.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is an actual singleton, and the last listed index is checked by direct enumeration.",
+      "clause": "shift",
+      "conclusion": "An existential witness plus equality of every other witness expresses exact uniqueness.",
+      "definitions": "The exponent has exactly the two listed values, giving shifts eleven and one hundred seventy-six.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The exponent has exactly the two listed values, giving shifts eleven and one hundred seventy-six.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index with exactly one ordered tuple falls in the fixed list.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five through seven. The exponent has exactly the two listed values, giving shifts eleven and one hundred seventy-six.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is an actual singleton, and the last listed index is checked by direct enumeration.",
+      "clause": "identity",
+      "conclusion": "An existential witness plus equality of every other witness expresses exact uniqueness.",
+      "definitions": "The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index with exactly one ordered tuple falls in the fixed list.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five through seven. The fixed positive denominator can be cleared in both directions, with exact divisibility following from the natural equality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is an actual singleton, and the last listed index is checked by direct enumeration.",
+      "clause": "positive",
+      "conclusion": "An existential witness plus equality of every other witness expresses exact uniqueness.",
+      "definitions": "The strict positivity guard applies to the input and leaves zero coordinates available.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The strict positivity guard applies to the input and leaves zero coordinates available.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index with exactly one ordered tuple falls in the fixed list.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five through seven. The strict positivity guard applies to the input and leaves zero coordinates available.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is an actual singleton, and the last listed index is checked by direct enumeration.",
+      "clause": "exists",
+      "conclusion": "An existential witness plus equality of every other witness expresses exact uniqueness.",
+      "definitions": "The implication starts from an actual admissible tuple, so zero representations do not satisfy the premise.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The implication starts from an actual admissible tuple, so zero representations do not satisfy the premise.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index with exactly one ordered tuple falls in the fixed list.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five through seven. The implication starts from an actual admissible tuple, so zero representations do not satisfy the premise.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is an actual singleton, and the last listed index is checked by direct enumeration.",
+      "clause": "only",
+      "conclusion": "An existential witness plus equality of every other witness expresses exact uniqueness.",
+      "definitions": "Every admissible tuple must equal the exhibited witness, which enforces at most one.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. Every admissible tuple must equal the exhibited witness, which enforces at most one.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index with exactly one ordered tuple falls in the fixed list.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five through seven. Every admissible tuple must equal the exhibited witness, which enforces at most one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is an actual singleton, and the last listed index is checked by direct enumeration.",
+      "clause": "necessary",
+      "conclusion": "An existential witness plus equality of every other witness expresses exact uniqueness.",
+      "definitions": "List membership is a consequence of exact uniqueness, as required by the source wording.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. List membership is a consequence of exact uniqueness, as required by the source wording.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index with exactly one ordered tuple falls in the fixed list.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five through seven. List membership is a consequence of exact uniqueness, as required by the source wording.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One is an actual singleton, and the last listed index is checked by direct enumeration.",
+      "clause": "indices",
+      "conclusion": "An existential witness plus equality of every other witness expresses exact uniqueness.",
+      "definitions": "The nine indices match the written order, including the value beyond the attached table.",
+      "dependencies": "The frozen target uses natural number arithmetic and finite product or list membership. The nine indices match the written order, including the value beyond the attached table.",
+      "hypotheses": "The positive input guard and fixed exponent choices are explicit; the exact equation enforces the necessary divisibility.",
+      "nonvacuity": "The representation at one has zero first and second coordinates, third coordinate seven and exponent zero.",
+      "quantifiers": "Every positive natural index with exactly one ordered tuple falls in the fixed list.",
+      "scope_and_credit": "This clause follows from Zhi-Wei Sun's fixed revision seventeen, lines five through seven. The nine indices match the written order, including the value beyond the attached table.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "89c142176168d57cc8b5c6b455357af0fce87d99c4963bef73282873c91647b7",
+  "repository": "lean4human/L4H-20261225-094540-1EAB-SunBinaryShiftUnique",
+  "reviewer_operation": "site-review-kphTdiVtzLQnT5nZQSsQWrxWX2egNS132sNiKv0Dx0g",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked the complete clause set against lines five through seven of the pinned author edition and both translations. Every positive natural index with exactly one ordered tuple falls in the fixed list. An existential witness plus equality of every other witness expresses exact uniqueness. One is an actual singleton, and the last listed index is checked by direct enumeration.",
+  "source_digest": "c6eb6442671fb4b9a651e3c993ec2d82be010098954fda51c7b6294077e229f0",
+  "target_id": "proposition"
+}
